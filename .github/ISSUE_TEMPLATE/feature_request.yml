@@ -1,0 +1,17 @@
+name: Suggest a feature
+description: An idea that would make BlockHours more useful.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should BlockHours do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help you?
+      description: When would you use it?
