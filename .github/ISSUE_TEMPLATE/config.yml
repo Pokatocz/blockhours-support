@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Common questions
+    url: https://github.com/Pokatocz/blockhours-support#common-questions
+    about: Quick answers to the most common problems.
